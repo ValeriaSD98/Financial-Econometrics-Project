@@ -1,8 +1,9 @@
-.envs
+.env
 data/processed/
 data/raw/
 __pycache__/
 .ipynb_checkpoints/
 /.venv
 data
+Todo.md
 
